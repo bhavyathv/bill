@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Hotel Ikigai{% endblock %}</title>
+    <!-- Tailwind CSS and custom fonts -->
+    <script src="https://jsdelivr.net"></script>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f5f0;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-6">
+    <div class="max-w-md w-full bg-white rounded-2xl shadow-xl overflow-hidden p-8 border-t-4 border-amber-600">
+        
+        <!-- Centralized Hotel Branding -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-light tracking-widest text-neutral-800">IKIGAI</h1>
+            <p class="text-xs text-neutral-500 mt-1 uppercase font-semibold">Hotel & Restaurant</p>
+        </div>
+
+        <!-- Child templates will inject their unique contents here -->
+        {% block content %}{% endblock %}
+
+    </div>
+</body>
+</html>
